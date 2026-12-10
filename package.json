@@ -1,0 +1,13 @@
+{
+  "name": "loopo-ui",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Loopo: a free, open-source dashboard design system. React + Tailwind v4 components, light and dark tokens, and a matching Figma kit. By Ingot UI.",
+  "license": "MIT",
+  "homepage": "https://ingotui.com/systems/loopo",
+  "keywords": ["dashboard", "design-system", "react", "tailwind", "tailwindcss-v4", "ui-kit", "figma", "components", "shadcn", "analytics"],
+  "peerDependencies": {
+    "react": ">=18",
+    "@base-ui/react": ">=1.0.0"
+  }
+}
